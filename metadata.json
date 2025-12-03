@@ -1,0 +1,5 @@
+{
+  "name": "FiberDiag Pro",
+  "description": "Advanced ONU/Router diagnostic dashboard featuring continuous ping, jitter analysis, optical power (dBm) monitoring, and AI-powered network health analysis.",
+  "requestFramePermissions": []
+}
